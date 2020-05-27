@@ -1,4 +1,4 @@
-                           **** **OWASP ZAP automated scan using Azure DevOps pipelines******
+                           ******OWASP ZAP automated scan using Azure DevOps pipelines******
 
 
 **Prerequisites**
